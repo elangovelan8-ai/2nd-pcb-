@@ -57,7 +57,3 @@ A compact, 2-layer DC-DC linear step-down power supply module based on the **LM7
 | **R1** | Thick Film Chip Resistor | $1\,\text{k}\Omega \pm 5\%$ | SMD 0805 | 1 |
 | **U1** | Surface Mount Indicator LED | Red LED | SMD 0805 | 1 |
 ---
-
-## 🛠️ Fabrication & Thermal Notes
-
-- **Manufacturing Compatibility:** JLCPCB standard 2-layer process with standard HASL finish.
