@@ -9,8 +9,10 @@ A compact, 2-layer DC-DC linear step-down power supply module based on the **LM7
 
 ### 1. Circuit Schematic
 <img width="2320" height="1635" alt="SCH_2nd_project_1-Sheet_1_2026-08-22" src="https://github.com/user-attachments/assets/3b8fb89d-9516-482d-9d98-fe2106dc48d3" />
+
 ### 2. 2D PCB Layout (Top & Bottom Layer Routing + Solid GND Plane)
 <img width="2160" height="1324" alt="PCB_PCB1_2026-08-22" src="https://github.com/user-attachments/assets/cf4e81e7-56ba-4e2d-a50f-f034c638126f" />
+
 ### 3. 3D Board Rendering
 <img width="2160" height="1536" alt="3D_PCB1_2026-08-22" src="https://github.com/user-attachments/assets/4fc79b4f-92cf-4048-9233-a01a1cb7991e" />
 ---
